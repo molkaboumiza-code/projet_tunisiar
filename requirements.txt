@@ -1,0 +1,10 @@
+pygrametl
+psycopg2-binary
+pandas
+numpy
+matplotlib
+streamlit
+python-dotenv
+requests
+lxml
+holidays

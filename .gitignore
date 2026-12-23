@@ -1,0 +1,12 @@
+# Ce que fait la ligne : Ignore le fichier .env.
+# Son rôle : Ton mot de passe ne part jamais sur GitHub.
+.env
+# Ce que fait la ligne : Ignore le dossier venv.
+# Son rôle : Il est très lourd et chacun peut le recréer avec requirements.txt.
+venv/
+# Ce que fait la ligne : Ignore les fichiers temporaires de Python.
+# Son rôle : Python les recrée tout seul.
+__pycache__/
+# Ce que fait la ligne : Ignore le dossier des données.
+# Son rôle : Il est lourd, et Zindi peut interdire de republier ses fichiers.
+donnees/

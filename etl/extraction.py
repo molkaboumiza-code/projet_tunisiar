@@ -91,11 +91,12 @@ def extraire_meteo(aeroports, codes, debut, fin):
 
 def extraire_modeles():
     chemin = telecharger(URL_AVIONS, "avions.html")
-    tableau = pd.read_html(chemin, match="IATA type code", encoding="utf-8")[0]
+    tableau = pd.read_html(chemin, match="Airbus A320", encoding="utf-8")[0]
+    tableau.columns = ["icao", "iata", "modele"]
     modeles = {}
     for i, ligne in tableau.iterrows():
-        nom = str(ligne["Model"]).split("[")[0].strip()
-        modeles[str(ligne["IATA type code"]).strip()] = nom
+        nom = str(ligne["modele"]).split("[")[0].strip()
+        modeles[str(ligne["iata"]).strip()] = nom
     return modeles
 
 
